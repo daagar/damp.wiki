@@ -1,5 +1,5 @@
 Welcome to the damp wiki!
 
-[Usage](Usage)
+[Usage](wiki/Usage)
 
-[FAQ](FAQ)
+[FAQ](wiki/FAQ)
