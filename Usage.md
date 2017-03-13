@@ -14,3 +14,16 @@ If you haven't already, ensure that you've enabled GMCP support in Settings->Gen
 ## Getting started
 Everything fires up automatically upon connecting to the MUD. Being walking around, and the mapper should follow along, creating rooms automatically!
 
+### Doors and Custom Exits
+Process for mapping doors or other custom exits:
+* Open the door and walk through normally to have the room mapped (ie., open north;north)
+* Use the '>' alias to map a custom exit (NOTE: Use commas to separate commands, and use long directions (south, not s)):
+    >open south,south
+* Repeat to establish the other direction:
+    >open north,north
+* For other custom exits, use the specific command necessary:
+    >climb rope
+* Optionally, add a graphical indicator to the map that a door is present:
+    ]s closed
+    ]e locked
+
