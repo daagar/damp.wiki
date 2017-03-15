@@ -12,7 +12,7 @@ If you haven't already, ensure that you've enabled GMCP support in Settings->Gen
 
 
 ## Getting started
-Everything fires up automatically upon connecting to the MUD. Being walking around, and the mapper should follow along, creating rooms automatically!
+Everything fires up automatically upon connecting to the MUD. Begin walking around, and the mapper should follow along, creating rooms automatically!
 
 ### Doors and Custom Exits
 Process for mapping doors or other custom exits:
