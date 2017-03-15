@@ -18,11 +18,11 @@ Everything fires up automatically upon connecting to the MUD. Begin walking arou
 Process for mapping doors or other custom exits:
 * Open the door and walk through normally to have the room mapped (ie., open north;north)
 * Use the '>' alias to map a custom exit (NOTE: Use commas to separate commands, and use long directions (south, not s)):
-    >open south,south
+    \>open south,south
 * Repeat to establish the other direction:
-    >open north,north
+    \>open north,north
 * For other custom exits, use the specific command necessary:
-    >climb rope
+    \>climb rope
 * Optionally, add a graphical indicator to the map that a door is present:
     ]s closed
     ]e locked
