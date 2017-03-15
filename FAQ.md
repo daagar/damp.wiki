@@ -1,6 +1,6 @@
 ## What is it?
 
-damp is a biased set of scripts for use with the [Mudlet][] mud client, and the DIKU MUD [Aardwolf][]. "Biased" in this case means it caters to the preferences and whims of the author, without a huge attempt at being generically friendly to all players. In other words, your mileage may vary. It is up on github so I don't lose it, since my attention wanders and this project goes dormant for years at a time until I get the bug to mess with it again.
+damp is a biased set of scripts for use with the [Mudlet][] mud client, and the MUD [Aardwolf][]. "Biased" in this case means it caters to the preferences and whims of the author, without a huge attempt at being generically friendly to all players. In other words, your mileage may vary. It is up on github so I don't lose it, since my attention wanders and this project goes dormant for years at a time until I get the bug to mess with it again.
 
 ## What isn't it?
 
