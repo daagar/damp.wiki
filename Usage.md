@@ -14,6 +14,8 @@ If you haven't already, ensure that you've enabled GMCP support in Settings->Gen
 ## Getting started
 Everything fires up automatically upon connecting to the MUD. Begin walking around, and the mapper should follow along, creating rooms automatically!
 
+**Be sure to run the command 'protocols gmcp rawcolor' while in-game!** This will eventually be turned on automatically for you, but you need to do this or the mapper will have fits. 
+
 ### Doors and Custom Exits
 Process for mapping doors or other custom exits:
 * Open the door and walk through normally to have the room mapped (ie., open north;north)
